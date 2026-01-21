@@ -1,0 +1,12 @@
+<Mod ID="BiggerStacks">
+  <Compatible>1.11b</Compatible>
+  <Name>
+    <EN>BiggerStacks</EN>
+    <ES>BiggerStacks</ES>
+  </Name>
+  <Description>
+    <EN>Increases max number of some items (including dynamite and rocks)</EN>
+    <ES>Incrementa el numero maximo de ciertos items (dinamita, piedras)</ES>
+  </Description>
+  <Version>1.0.2.0</Version>
+</Mod>

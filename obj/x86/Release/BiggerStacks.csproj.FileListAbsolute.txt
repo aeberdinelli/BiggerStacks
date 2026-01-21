@@ -1,0 +1,6 @@
+C:\dev\modapi_20210818_1.0.5.0\projects\TheForest\BiggerStacks\Mod\BiggerStacks.dll
+C:\dev\modapi_20210818_1.0.5.0\projects\TheForest\BiggerStacks\Mod\BiggerStacks.pdb
+C:\dev\modapi_20210818_1.0.5.0\projects\TheForest\BiggerStacks\obj\x86\Release\BiggerStacks.csproj.AssemblyReference.cache
+C:\dev\modapi_20210818_1.0.5.0\projects\TheForest\BiggerStacks\obj\x86\Release\BiggerStacks.csproj.CoreCompileInputs.cache
+C:\dev\modapi_20210818_1.0.5.0\projects\TheForest\BiggerStacks\obj\x86\Release\BiggerStacks.dll
+C:\dev\modapi_20210818_1.0.5.0\projects\TheForest\BiggerStacks\obj\x86\Release\BiggerStacks.pdb
